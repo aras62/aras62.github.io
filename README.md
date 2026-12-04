@@ -20,6 +20,9 @@ Then open http://localhost:8000.
 | `js/name-bot.js` | The robot that builds the name, fixes its mistakes, and repairs letters visitors knock over |
 | `js/scenes.js` | The looping animations in the focus panel and research cards |
 | `img/amir.jpg` | Portrait (rotated, cropped, location and camera metadata removed) |
+| `img/logo.svg`, `img/logo.png` | AR monogram, red outline (Canadian flag red, #D52B1E) with a transparent inside: the A's right leg is the R's stem, and the A's crossbar runs on into the R's bowl |
+| `favicons/favicon.svg` | Browser-tab icon (the monogram, with slightly heavier lines, on a rounded white tile); the PNG/ICO sizes in `favicons/` are rendered from it |
+| `favicons/icon-square.svg` | Same tile with square corners, the source for the Apple and Windows icons (those systems round the corners themselves) |
 
 ## Common edits
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" rx="0" fill="#fff"/>
+  <g transform="translate(300 302) scale(0.84) translate(-296.5 -284)">
+  <defs>
+    <clipPath id="ico"><rect x="-200" y="78" width="1000" height="412"/></clipPath>
+    <clipPath id="ici"><rect x="-200" y="99" width="1000" height="370"/></clipPath>
+    <mask id="icm" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1000" height="1000">
+      <rect x="-200" y="-200" width="1000" height="1000" fill="#fff"/>
+      <g clip-path="url(#ici)" fill="none" stroke="#000" stroke-width="44" stroke-linejoin="miter" stroke-miterlimit="8"><path d="M40.3 520L310 110V520"/><path d="M310 110H400A115 115 0 0 1 400 340H158.7"/><path d="M410 340L554 520"/></g>
+    </mask>
+  </defs>
+  <g mask="url(#icm)"><g clip-path="url(#ico)" fill="none" stroke="#d52b1e" stroke-width="86" stroke-linejoin="miter" stroke-miterlimit="8"><path d="M40.3 520L310 110V520"/><path d="M310 110H400A115 115 0 0 1 400 340H158.7"/><path d="M410 340L554 520"/></g></g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 66 583 436" role="img" aria-label="Amir Rasouli">
+  <title>Amir Rasouli</title>
+  <defs>
+    <clipPath id="aro"><rect x="-200" y="78" width="1000" height="412"/></clipPath>
+    <clipPath id="ari"><rect x="-200" y="89" width="1000" height="390"/></clipPath>
+    <mask id="arm" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1000" height="1000">
+      <rect x="-200" y="-200" width="1000" height="1000" fill="#fff"/>
+      <g clip-path="url(#ari)" fill="none" stroke="#000" stroke-width="50" stroke-linejoin="miter" stroke-miterlimit="8"><path d="M40.3 520L310 110V520"/><path d="M310 110H400A115 115 0 0 1 400 340H158.7"/><path d="M410 340L554 520"/></g>
+    </mask>
+  </defs>
+  <g mask="url(#arm)"><g clip-path="url(#aro)" fill="none" stroke="#d52b1e" stroke-width="72" stroke-linejoin="miter" stroke-miterlimit="8"><path d="M40.3 520L310 110V520"/><path d="M310 110H400A115 115 0 0 1 400 340H158.7"/><path d="M410 340L554 520"/></g></g>
+</svg>
